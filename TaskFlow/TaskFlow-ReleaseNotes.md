@@ -51,13 +51,13 @@ Version 1.2 introduces enterprise single sign-on (SSO), Google Calendar due-date
 ### 2.1 New features
 
 **SAML 2.0 single sign-on (SSO)**  
-Workspace admins can now connect identity providers such as Okta, Google Workspace, and Microsoft Entra ID so team members can sign in with their company credentials. For setup steps, see the [TaskFlow Admin Guide](admin-guide.md).
+Workspace admins can now connect identity providers such as Okta, Google Workspace, and Microsoft Entra ID so team members can sign in with their company credentials. For setup steps, see the [TaskFlow Admin Guide](TaskFlow-AdminGuide.md).
 
 **Google Calendar sync**  
 Once connected by a workspace admin, card due dates automatically appear on team members' Google Calendars and update whenever a due date changes in TaskFlow.
 
 **Global workspace search (`Ctrl+K` / `Cmd+K`)**  
-Press **Ctrl+K** (Windows/Linux) or **Cmd+K** (Mac) from any screen to search cards, boards, labels, and teammates across your entire workspace. See [Use global search](user-guide.md#62-use-global-search) in the User Guide.
+Press **Ctrl+K** (Windows/Linux) or **Cmd+K** (Mac) from any screen to search cards, boards, labels, and teammates across your entire workspace. See [Use global search](TaskFlow-UserGuide.md#62-use-global-search) in the User Guide.
 
 ### 2.2 Improvements
 
