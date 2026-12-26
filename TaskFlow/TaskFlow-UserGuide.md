@@ -338,6 +338,6 @@ Use filters to focus on specific tasks when a board has many cards:
 1. Select your profile avatar in the top-right corner and go to **Profile settings** > **Notifications**.
 2. Confirm that **Email notifications** is turned on.
 3. Change **Notification frequency** from *Daily digest* to *Instant*.
-4. Check your email spam folder and add `notifications@taskflow.io` to your safe senders list.
+4. Check your email spam folder and add `notifications@taskflow.io` to your safe senders list.  
 
 
