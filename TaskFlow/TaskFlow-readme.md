@@ -35,9 +35,9 @@ TaskFlow has four core resources:
 
 | Document | Focus & Target Audience | Link |
 | :--- | :--- | :--- |
-| **TaskFlow User Guide** | End-to-end task-based guide for creating boards, managing task cards, setting due dates, and filtering views written for Team Members & Project Managers. | [**View Guide**](user-guide.md) |
-| **TaskFlow Admin Guide** | Step-by-step setup guide for managing team roles, setting login security, connecting Slack and email notifications, and exporting data written for Workspace Admins. | [**View Guide**](admin-guide.md) |
-| **TaskFlow Release Notes** | Summary of new features, product improvements, and bug fixes in each TaskFlow release written for All Users. | [**View Guide**](release-notes.md) |
+| **TaskFlow User Guide** | End-to-end task-based guide for creating boards, managing task cards, setting due dates, and filtering views written for Team Members & Project Managers. | [**View Guide**](TaskFlow-UserGuide.md) |
+| **TaskFlow Admin Guide** | Step-by-step setup guide for managing team roles, setting login security, connecting Slack and email notifications, and exporting data written for Workspace Admins. | [**View Guide**](TaskFlow-AdminGuide.md) |
+| **TaskFlow Release Notes** | Summary of new features, product improvements, and bug fixes in each TaskFlow release written for All Users. | [**View Guide**](TaskFlow-ReleaseNotes.md) |
 
 ---
 
